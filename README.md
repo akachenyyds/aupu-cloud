@@ -8,6 +8,19 @@
 
 仓库：[akachenyyds/aupu-cloud](https://github.com/akachenyyds/aupu-cloud)。当前实际证据和未验证范围见 [审阅报告](docs/REVIEW.md)。
 
+## English overview
+
+A community-maintained, unofficial Home Assistant integration for the AUPU Q360T5-Pro bathroom heater. The project connects to the vendor's cloud via REST and MQTT, exposes device entities, and implements bounded reconnects, parameter validation, and state-based confirmation of control requests.
+
+- **Scope:** Q360T5-Pro only; 25 entities per device (24 enabled by default).
+- **Validation:** the documented isolated test run passed 121 tests on Home Assistant 2026.9.4 / Python 3.14.2. SMS login and cloud MQTT read/reconnect were checked on two personally owned devices. See the [review report](docs/REVIEW.md) for evidence and limitations.
+- **Status:** community beta 0.4.0b1; production HA installation, long-term reliability, additional models, and HACS installation remain unverified.
+- **Installation:** manual custom-component installation; see the Chinese instructions below and [usage guide](docs/USAGE.md).
+- **Security:** cloud-dependent; not a local-control protocol. Keep credentials and device identifiers private. See [SECURITY.md](SECURITY.md).
+- **License:** MIT for original implementation; vendor services and third-party dependencies retain their respective terms.
+
+The project is not affiliated with AUPU or Home Assistant. AI-assisted implementation, testing, and documentation are disclosed in the provenance section below.
+
 ## 支持范围
 
 | 项目 | 当前范围 |
